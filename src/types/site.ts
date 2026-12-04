@@ -18,14 +18,14 @@ export interface SkillGroup {
 export interface Project {
   slug: string;
   name: string;
-  year: string;
   description: string;
   role: string;
   stack: string[];
   features: string[];
+  platforms?: string[];
   liveUrl?: string;
   githubUrl?: string;
-  image: string;
+  icon: "wallet" | "users" | "gem" | "graduation-cap" | "check-square";
 }
 
 export interface ExperienceItem {
