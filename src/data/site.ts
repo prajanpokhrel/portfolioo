@@ -5,10 +5,9 @@ export const site = {
   role: "App Developer",
   tagline: "Building Digital Experiences That Make an Impact.",
   description:
-    "Prajan Pokhrel is an App Developer specializing in Flutter, React Native, and Firebase — crafting fast, reliable mobile experiences from idea to app store.",
-  location: "Nepal",
-  // TODO: replace with your real inbox before publishing.
-  email: "hello@prajanpokhrel.dev",
+    "Prajan Pokhrel is an App Developer specializing in Flutter, Dart, and Firebase — crafting fast, reliable mobile experiences from idea to app store.",
+  location: "Lalitpur, Nepal",
+  email: "prajanpokhrel09@gmail.com",
   url: "https://prajanpokhrel.dev",
 } as const;
 

@@ -66,9 +66,9 @@ export function Hero() {
           </motion.h1>
 
           <motion.p variants={item} className="mt-6 max-w-md text-base leading-relaxed text-muted">
-            I&apos;m Prajan Pokhrel, an App Developer who turns ideas into fast, reliable
-            mobile products — from first prototype to app store launch, with Flutter and
-            React Native.
+            I&apos;m Prajan Pokhrel, a Flutter Developer who turns ideas into fast, reliable
+            mobile products — from first prototype to live apps on the Play Store and App
+            Store.
           </motion.p>
 
           <motion.div variants={item} className="mt-9 flex flex-wrap items-center gap-4">

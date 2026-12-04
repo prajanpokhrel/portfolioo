@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   keywords: [
     "App Developer",
     "Flutter Developer",
-    "React Native Developer",
+    "Dart Developer",
     "Mobile App Development",
     "Prajan Pokhrel",
   ],
