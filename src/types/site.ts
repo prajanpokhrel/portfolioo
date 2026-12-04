@@ -22,8 +22,8 @@ export interface Project {
   role: string;
   stack: string[];
   features: string[];
-  platforms?: string[];
-  liveUrl?: string;
+  androidUrl?: string;
+  iosUrl?: string;
   githubUrl?: string;
   icon: "wallet" | "users" | "gem" | "graduation-cap" | "check-square";
 }

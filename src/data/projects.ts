@@ -16,7 +16,8 @@ export const projects: Project[] = [
       "Push notifications",
       "Map integration",
     ],
-    platforms: ["Android", "iOS"],
+    androidUrl: "https://play.google.com/store/apps/details?id=com.achilles.espotclub.customer",
+    iosUrl: "https://apps.apple.com/np/app/espotclub/id6792482270",
     icon: "wallet",
   },
   {
@@ -34,7 +35,8 @@ export const projects: Project[] = [
       "Real-time location tracking",
       "Push notifications",
     ],
-    platforms: ["Android", "iOS"],
+    androidUrl: "https://play.google.com/store/apps/details?id=com.espotclub.leader",
+    iosUrl: "https://apps.apple.com/np/app/espot-leader/id6811348723",
     icon: "users",
   },
   {
@@ -52,7 +54,7 @@ export const projects: Project[] = [
       "Report generation",
       "PDF export",
     ],
-    platforms: ["Android"],
+    androidUrl: "https://play.google.com/store/apps/details?id=com.nepinfinity.setubooks",
     icon: "gem",
   },
   {

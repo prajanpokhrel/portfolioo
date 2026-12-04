@@ -37,16 +37,28 @@ export function ProjectPreview({ project, className }: { project: Project; class
       </span>
       <Icon className="relative h-14 w-14 text-accent" strokeWidth={1.25} />
 
-      {project.platforms && (
+      {(project.androidUrl || project.iosUrl) && (
         <div className="absolute bottom-4 left-4 flex gap-2">
-          {project.platforms.map((platform) => (
-            <span
-              key={platform}
-              className="rounded-md border border-border bg-background/80 px-2.5 py-1 font-mono text-[11px] text-muted backdrop-blur-sm"
+          {project.androidUrl && (
+            <a
+              href={project.androidUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-md border border-border bg-background/80 px-2.5 py-1 font-mono text-[11px] text-muted backdrop-blur-sm transition-colors hover:border-accent/50 hover:text-accent"
             >
-              {platform}
-            </span>
-          ))}
+              Play Store
+            </a>
+          )}
+          {project.iosUrl && (
+            <a
+              href={project.iosUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-md border border-border bg-background/80 px-2.5 py-1 font-mono text-[11px] text-muted backdrop-blur-sm transition-colors hover:border-accent/50 hover:text-accent"
+            >
+              App Store
+            </a>
+          )}
         </div>
       )}
     </div>
